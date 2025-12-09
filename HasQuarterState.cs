@@ -1,27 +1,30 @@
 ﻿public class HasQuarterState : IState
 {
+    private GumballMachine gumballMachine;
     public HasQuarterState(GumballMachine gumballMachine)
     {
-
+        this.gumballMachine = gumballMachine;
     }
 
     public void Dispense()
     {
-        throw new NotImplementedException();
+        Console.WriteLine("No gumball dispensed");
     }
 
     public void EjectQuarter()
     {
-        throw new NotImplementedException();
+        Console.WriteLine("Quarter returned");
+        gumballMachine.SetState(gumballMachine.NoQuarterState);
     }
 
     public void InsertQuarter()
     {
-        throw new NotImplementedException();
+        Console.WriteLine("You can't insert another quarter");
     }
 
     public void TurnCrank()
     {
-        throw new NotImplementedException();
+        Console.WriteLine("You turned...");
+        gumballMachine.SetState(gumballMachine.SoldState);
     }
 }

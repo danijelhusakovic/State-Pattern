@@ -12,3 +12,4 @@ C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\refint\StatePattern.dll
 C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.pdb
 C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.genruntimeconfig.cache
 C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\ref\StatePattern.dll
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.sourcelink.json

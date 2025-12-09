@@ -6,15 +6,16 @@
     public IState HasQuarterState;
 
     IState state;
-    int count = 0;
+    public int Count = 0;
 
     public GumballMachine(int numberOfGumballs)
     {
         SoldOutState = new SoldState(this);
+        SoldState = new SoldState(this);
         NoQuarterState = new NoQuarterState(this);
         HasQuarterState = new HasQuarterState(this);
 
-        this.count = numberOfGumballs;
+        this.Count = numberOfGumballs;
         state = SoldOutState;
         if(numberOfGumballs > 0)
         {
@@ -46,9 +47,14 @@
     public void ReleaseBall()
     {
         Console.WriteLine("a gumball comes rolling out the slot...");
-        if (count >= 1)
+        if (Count >= 1)
         {
-            count--;
+            Count--;
         }
+    }
+
+    public override string ToString()
+    {
+        return $"{state.ToString()} , number of gumballs: {Count}";
     }
 }
