@@ -1,0 +1,14 @@
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.AssemblyInfoInputs.cache
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.AssemblyInfo.cs
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.csproj.CoreCompileInputs.cache
+C:\Users\Danijel\Desktop\StatePattern\bin\Debug\net10.0\StatePattern.exe
+C:\Users\Danijel\Desktop\StatePattern\bin\Debug\net10.0\StatePattern.deps.json
+C:\Users\Danijel\Desktop\StatePattern\bin\Debug\net10.0\StatePattern.runtimeconfig.json
+C:\Users\Danijel\Desktop\StatePattern\bin\Debug\net10.0\StatePattern.dll
+C:\Users\Danijel\Desktop\StatePattern\bin\Debug\net10.0\StatePattern.pdb
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.dll
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\refint\StatePattern.dll
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.pdb
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\StatePattern.genruntimeconfig.cache
+C:\Users\Danijel\Desktop\StatePattern\obj\Debug\net10.0\ref\StatePattern.dll
